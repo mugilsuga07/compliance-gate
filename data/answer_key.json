@@ -1,0 +1,2334 @@
+{
+  "run_date": "2026-12-15",
+  "billing_period": [
+    "2026-11-01",
+    "2026-11-30"
+  ],
+  "project": {
+    "project_id": "HCG-2611",
+    "name": "Maplewood Middle School Gymnasium Addition",
+    "location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+    "owner": "Maplewood County Board of Education"
+  },
+  "cases": [
+    {
+      "sub_id": "S01",
+      "case": "C1",
+      "scenario": "Clean",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S01_cardinal-concrete-works/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "10/25/2026",
+            "certificate_number": "CERT-12552",
+            "producer": "Blue Ridge Risk Partners",
+            "producer_contact": "Hannah Delgado",
+            "producer_phone": "865-555-0200",
+            "producer_email": "certs@blue-ridge-risk-partners.example.com",
+            "insured_name": "Cardinal Concrete Works, LLC",
+            "insured_address": "1924 Industrial Pkwy, Knoxville, TN 37919",
+            "insurers": {
+              "A": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-217301",
+              "eff": "07/25/2026",
+              "exp": "07/25/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-480612",
+              "eff": "07/25/2026",
+              "exp": "07/25/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-972064",
+              "eff": "07/25/2026",
+              "exp": "07/25/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-351083",
+              "eff": "07/25/2026",
+              "exp": "07/25/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S01_cardinal-concrete-works/w9.pdf",
+          "truth": {
+            "legal_name": "Cardinal Concrete Works, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "1924 Industrial Pkwy, Knoxville, TN 37919",
+            "tin_type": "EIN",
+            "tin": "00-4744854",
+            "signed": true,
+            "signer": "Dana Whitaker",
+            "signed_date": "05/08/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S01_cardinal-concrete-works/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Cardinal Concrete Works, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 16650.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Dana Whitaker",
+            "signer_title": "Owner",
+            "signed_date": "12/03/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S01-11",
+      "amount_due": 16650.0
+    },
+    {
+      "sub_id": "S02",
+      "case": "C2",
+      "scenario": "Clean",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S02_ridgeline-masonry/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/17/2026",
+            "certificate_number": "CERT-96474",
+            "producer": "Tennessee Valley Insurance Group",
+            "producer_contact": "Dana Raman",
+            "producer_phone": "865-555-0201",
+            "producer_email": "certs@tennessee-valley-insurance-group.example.com",
+            "insured_name": "Ridgeline Masonry, Inc.",
+            "insured_address": "9035 Kingston Pike, Maryville, TN 37801",
+            "insurers": {
+              "A": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-598369",
+              "eff": "06/27/2026",
+              "exp": "06/27/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-676510",
+              "eff": "06/27/2026",
+              "exp": "06/27/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-273148",
+              "eff": "06/27/2026",
+              "exp": "06/27/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-653306",
+              "eff": "06/27/2026",
+              "exp": "06/27/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S02_ridgeline-masonry/w9.pdf",
+          "truth": {
+            "legal_name": "Ridgeline Masonry, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "9035 Kingston Pike, Maryville, TN 37801",
+            "tin_type": "EIN",
+            "tin": "00-1533224",
+            "signed": true,
+            "signer": "Marcus Okafor",
+            "signed_date": "09/14/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S02_ridgeline-masonry/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Ridgeline Masonry, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 32400.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Marcus Okafor",
+            "signer_title": "Owner",
+            "signed_date": "12/05/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S02-11",
+      "amount_due": 32400.0
+    },
+    {
+      "sub_id": "S03",
+      "case": "H1",
+      "scenario": "Clean but certificate is a crooked, noisy scan (no text layer)",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S03_tellico-steel-erectors/coi.pdf",
+          "layout": "A",
+          "scanned": true,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "10/31/2026",
+            "certificate_number": "CERT-98039",
+            "producer": "Cumberland Commercial Insurance",
+            "producer_contact": "Wes Morales",
+            "producer_phone": "865-555-0202",
+            "producer_email": "certs@cumberland-commercial-insurance.example.com",
+            "insured_name": "Tellico Steel Erectors, LLC",
+            "insured_address": "3682 Old Maryville Rd, Oak Ridge, TN 37830",
+            "insurers": {
+              "A": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-781446",
+              "eff": "08/23/2026",
+              "exp": "08/23/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-491559",
+              "eff": "08/23/2026",
+              "exp": "08/23/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-559381",
+              "eff": "08/23/2026",
+              "exp": "08/23/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-226882",
+              "eff": "08/23/2026",
+              "exp": "08/23/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S03_tellico-steel-erectors/w9.pdf",
+          "truth": {
+            "legal_name": "Tellico Steel Erectors, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "3682 Old Maryville Rd, Oak Ridge, TN 37830",
+            "tin_type": "EIN",
+            "tin": "00-4335942",
+            "signed": true,
+            "signer": "Priya Raman",
+            "signed_date": "06/08/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S03_tellico-steel-erectors/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Tellico Steel Erectors, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 26550.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Priya Raman",
+            "signer_title": "Owner",
+            "signed_date": "12/03/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S03-11",
+      "amount_due": 26550.0
+    },
+    {
+      "sub_id": "S04",
+      "case": "C3",
+      "scenario": "Clean",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S04_foothills-framing-carpentry/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/25/2026",
+            "certificate_number": "CERT-19305",
+            "producer": "Appalachian Surety & Risk",
+            "producer_contact": "Tyrell Morales",
+            "producer_phone": "865-555-0203",
+            "producer_email": "certs@appalachian-surety-risk.example.com",
+            "insured_name": "Foothills Framing & Carpentry, LLC",
+            "insured_address": "3711 Clinton Hwy, Lenoir City, TN 37771",
+            "insurers": {
+              "A": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-842225",
+              "eff": "07/18/2026",
+              "exp": "07/18/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-761759",
+              "eff": "07/18/2026",
+              "exp": "07/18/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-161733",
+              "eff": "07/18/2026",
+              "exp": "07/18/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-170674",
+              "eff": "07/18/2026",
+              "exp": "07/18/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S04_foothills-framing-carpentry/w9.pdf",
+          "truth": {
+            "legal_name": "Foothills Framing & Carpentry, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "3711 Clinton Hwy, Lenoir City, TN 37771",
+            "tin_type": "EIN",
+            "tin": "00-1109031",
+            "signed": true,
+            "signer": "Luis Delgado",
+            "signed_date": "05/28/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S04_foothills-framing-carpentry/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Foothills Framing & Carpentry, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 84240.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Luis Delgado",
+            "signer_title": "Owner",
+            "signed_date": "12/07/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S04-11",
+      "amount_due": 84240.0
+    },
+    {
+      "sub_id": "S05",
+      "case": "H2",
+      "scenario": "Clean but certificate uses a different layout and date format",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S05_clearwater-roofing-waterproofing/coi.pdf",
+          "layout": "B",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/17/2026",
+            "certificate_number": "CERT-84847",
+            "producer": "Blue Ridge Risk Partners",
+            "producer_contact": "Luis Raman",
+            "producer_phone": "865-555-0204",
+            "producer_email": "certs@blue-ridge-risk-partners.example.com",
+            "insured_name": "Clearwater Roofing & Waterproofing, Inc.",
+            "insured_address": "5674 Rutledge Pike, Sevierville, TN 37862",
+            "insurers": {
+              "A": {
+                "name": "Lantern Specialty Insurance Co.",
+                "naic": "99542"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-704201",
+              "eff": "04/09/2026",
+              "exp": "04/09/2027",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-595631",
+              "eff": "04/09/2026",
+              "exp": "04/09/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-354801",
+              "eff": "04/09/2026",
+              "exp": "04/09/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-946721",
+              "eff": "04/09/2026",
+              "exp": "04/09/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S05_clearwater-roofing-waterproofing/w9.pdf",
+          "truth": {
+            "legal_name": "Clearwater Roofing & Waterproofing, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "5674 Rutledge Pike, Sevierville, TN 37862",
+            "tin_type": "EIN",
+            "tin": "00-6647119",
+            "signed": true,
+            "signer": "Hannah Brooks",
+            "signed_date": "08/07/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S05_clearwater-roofing-waterproofing/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Clearwater Roofing & Waterproofing, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 38250.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Hannah Brooks",
+            "signer_title": "Owner",
+            "signed_date": "12/03/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S05-11",
+      "amount_due": 38250.0
+    },
+    {
+      "sub_id": "S06",
+      "case": "C4",
+      "scenario": "Clean",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S06_summit-door-hardware/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/22/2026",
+            "certificate_number": "CERT-98259",
+            "producer": "Tennessee Valley Insurance Group",
+            "producer_contact": "Marcus Ivers",
+            "producer_phone": "865-555-0205",
+            "producer_email": "certs@tennessee-valley-insurance-group.example.com",
+            "insured_name": "Summit Door & Hardware, LLC",
+            "insured_address": "6324 Alcoa Hwy, Morristown, TN 37813",
+            "insurers": {
+              "A": {
+                "name": "Lantern Specialty Insurance Co.",
+                "naic": "99542"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-785197",
+              "eff": "06/12/2026",
+              "exp": "06/12/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-777568",
+              "eff": "06/12/2026",
+              "exp": "06/12/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-203198",
+              "eff": "06/12/2026",
+              "exp": "06/12/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-522179",
+              "eff": "06/12/2026",
+              "exp": "06/12/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S06_summit-door-hardware/w9.pdf",
+          "truth": {
+            "legal_name": "Summit Door & Hardware, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "6324 Alcoa Hwy, Morristown, TN 37813",
+            "tin_type": "EIN",
+            "tin": "00-5437923",
+            "signed": true,
+            "signer": "Tyrell Jenkins",
+            "signed_date": "07/26/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S06_summit-door-hardware/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Summit Door & Hardware, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 25920.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Tyrell Jenkins",
+            "signer_title": "Owner",
+            "signed_date": "12/03/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S06-11",
+      "amount_due": 25920.0
+    },
+    {
+      "sub_id": "S07",
+      "case": "C5",
+      "scenario": "Clean",
+      "expected_decision": "READY",
+      "expected_reasons": [],
+      "documents": {
+        "coi": {
+          "file": "S07_bluebird-drywall-acoustics/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/14/2026",
+            "certificate_number": "CERT-46509",
+            "producer": "Cumberland Commercial Insurance",
+            "producer_contact": "Eli Pruitt",
+            "producer_phone": "865-555-0206",
+            "producer_email": "certs@cumberland-commercial-insurance.example.com",
+            "insured_name": "Bluebird Drywall & Acoustics, Inc.",
+            "insured_address": "8885 Chapman Hwy, Knoxville, TN 37919",
+            "insurers": {
+              "A": {
+                "name": "Lantern Specialty Insurance Co.",
+                "naic": "99542"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-585100",
+              "eff": "04/18/2026",
+              "exp": "04/18/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-361941",
+              "eff": "04/18/2026",
+              "exp": "04/18/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-179046",
+              "eff": "04/18/2026",
+              "exp": "04/18/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-947272",
+              "eff": "04/18/2026",
+              "exp": "04/18/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S07_bluebird-drywall-acoustics/w9.pdf",
+          "truth": {
+            "legal_name": "Bluebird Drywall & Acoustics, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "8885 Chapman Hwy, Knoxville, TN 37919",
+            "tin_type": "EIN",
+            "tin": "00-5918715",
+            "signed": true,
+            "signer": "Grace Kim",
+            "signed_date": "09/04/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S07_bluebird-drywall-acoustics/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Bluebird Drywall & Acoustics, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 17280.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Grace Kim",
+            "signer_title": "Owner",
+            "signed_date": "12/02/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S07-11",
+      "amount_due": 17280.0
+    },
+    {
+      "sub_id": "S08",
+      "case": "H3",
+      "scenario": "Certificate scan has an ink smudge over the general liability expiry date",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "LOW_CONFIDENCE_FIELD"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S08_laurel-fire-protection/coi.pdf",
+          "layout": "A",
+          "scanned": true,
+          "unreadable_fields": [
+            "gl.exp"
+          ],
+          "truth": {
+            "date_issued": "10/25/2026",
+            "certificate_number": "CERT-73092",
+            "producer": "Appalachian Surety & Risk",
+            "producer_contact": "Caleb Raman",
+            "producer_phone": "865-555-0207",
+            "producer_email": "certs@appalachian-surety-risk.example.com",
+            "insured_name": "Laurel Fire Protection, LLC",
+            "insured_address": "9559 Lovell Rd, Maryville, TN 37801",
+            "insurers": {
+              "A": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-324130",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-520521",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-161483",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-497382",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S08_laurel-fire-protection/w9.pdf",
+          "truth": {
+            "legal_name": "Laurel Fire Protection, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "9559 Lovell Rd, Maryville, TN 37801",
+            "tin_type": "EIN",
+            "tin": "00-4823498",
+            "signed": true,
+            "signer": "Owen Mercer",
+            "signed_date": "05/13/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S08_laurel-fire-protection/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Laurel Fire Protection, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 26550.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Owen Mercer",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S08-11",
+      "amount_due": 26550.0
+    },
+    {
+      "sub_id": "S09",
+      "case": "W1",
+      "scenario": "Insurance expires in 20 days",
+      "expected_decision": "WARN",
+      "expected_reasons": [
+        "COI_EXPIRING_SOON"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S09_smoky-ridge-plumbing/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/07/2026",
+            "certificate_number": "CERT-38534",
+            "producer": "Blue Ridge Risk Partners",
+            "producer_contact": "Andre Jenkins",
+            "producer_phone": "865-555-0208",
+            "producer_email": "certs@blue-ridge-risk-partners.example.com",
+            "insured_name": "Smoky Ridge Plumbing, LLC",
+            "insured_address": "3914 Middlebrook Pike, Oak Ridge, TN 37830",
+            "insurers": {
+              "A": {
+                "name": "Lantern Specialty Insurance Co.",
+                "naic": "99542"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-161324",
+              "eff": "01/04/2026",
+              "exp": "01/04/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-707314",
+              "eff": "01/04/2026",
+              "exp": "01/04/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-871476",
+              "eff": "01/04/2026",
+              "exp": "01/04/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-884309",
+              "eff": "01/04/2026",
+              "exp": "01/04/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S09_smoky-ridge-plumbing/w9.pdf",
+          "truth": {
+            "legal_name": "Smoky Ridge Plumbing, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "3914 Middlebrook Pike, Oak Ridge, TN 37830",
+            "tin_type": "EIN",
+            "tin": "00-8606962",
+            "signed": true,
+            "signer": "Mei Lin",
+            "signed_date": "07/02/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S09_smoky-ridge-plumbing/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Smoky Ridge Plumbing, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 25920.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Mei Lin",
+            "signer_title": "Owner",
+            "signed_date": "12/02/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S09-11",
+      "amount_due": 25920.0
+    },
+    {
+      "sub_id": "S10",
+      "case": "W2",
+      "scenario": "Insurance expires in 5 days",
+      "expected_decision": "WARN",
+      "expected_reasons": [
+        "COI_EXPIRING_URGENT"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S10_pinecrest-mechanical/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/20/2026",
+            "certificate_number": "CERT-34356",
+            "producer": "Tennessee Valley Insurance Group",
+            "producer_contact": "Eli Jenkins",
+            "producer_phone": "865-555-0209",
+            "producer_email": "certs@tennessee-valley-insurance-group.example.com",
+            "insured_name": "Pinecrest Mechanical, Inc.",
+            "insured_address": "6165 Asheville Hwy, Lenoir City, TN 37771",
+            "insurers": {
+              "A": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-171849",
+              "eff": "12/20/2025",
+              "exp": "12/20/2026",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-723939",
+              "eff": "12/20/2025",
+              "exp": "12/20/2026",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-171262",
+              "eff": "12/20/2025",
+              "exp": "12/20/2026",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-523389",
+              "eff": "12/20/2025",
+              "exp": "12/20/2026",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S10_pinecrest-mechanical/w9.pdf",
+          "truth": {
+            "legal_name": "Pinecrest Mechanical, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "6165 Asheville Hwy, Lenoir City, TN 37771",
+            "tin_type": "EIN",
+            "tin": "00-2197935",
+            "signed": true,
+            "signer": "Caleb Hollis",
+            "signed_date": "05/19/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S10_pinecrest-mechanical/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Pinecrest Mechanical, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 55305.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Caleb Hollis",
+            "signer_title": "Owner",
+            "signed_date": "12/05/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S10-11",
+      "amount_due": 55305.0
+    },
+    {
+      "sub_id": "S11",
+      "case": "W3",
+      "scenario": "W-9 legal name written slightly differently from vendor record",
+      "expected_decision": "WARN",
+      "expected_reasons": [
+        "W9_NAME_MISMATCH"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S11_volunteer-state-electric/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "10/19/2026",
+            "certificate_number": "CERT-84085",
+            "producer": "Cumberland Commercial Insurance",
+            "producer_contact": "Mei Cole",
+            "producer_phone": "865-555-0210",
+            "producer_email": "certs@cumberland-commercial-insurance.example.com",
+            "insured_name": "Volunteer State Electric, LLC",
+            "insured_address": "8851 Industrial Pkwy, Sevierville, TN 37862",
+            "insurers": {
+              "A": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-648177",
+              "eff": "03/20/2026",
+              "exp": "03/20/2027",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-431737",
+              "eff": "03/20/2026",
+              "exp": "03/20/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-373432",
+              "eff": "03/20/2026",
+              "exp": "03/20/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-802258",
+              "eff": "03/20/2026",
+              "exp": "03/20/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S11_volunteer-state-electric/w9.pdf",
+          "truth": {
+            "legal_name": "Volunteer St. Electric, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "8851 Industrial Pkwy, Sevierville, TN 37862",
+            "tin_type": "EIN",
+            "tin": "00-7366205",
+            "signed": true,
+            "signer": "Rosa Vargas",
+            "signed_date": "07/08/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S11_volunteer-state-electric/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Volunteer State Electric, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 49770.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Rosa Vargas",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S11-11",
+      "amount_due": 49770.0
+    },
+    {
+      "sub_id": "S12",
+      "case": "P1",
+      "scenario": "Insurance already expired",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "COI_EXPIRED"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S12_hollow-creek-painting/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/21/2026",
+            "certificate_number": "CERT-11220",
+            "producer": "Appalachian Surety & Risk",
+            "producer_contact": "Rosa Sato",
+            "producer_phone": "865-555-0211",
+            "producer_email": "certs@appalachian-surety-risk.example.com",
+            "insured_name": "Hollow Creek Painting, LLC",
+            "insured_address": "3698 Kingston Pike, Morristown, TN 37813",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-580547",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-751332",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-690341",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-176819",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S12_hollow-creek-painting/w9.pdf",
+          "truth": {
+            "legal_name": "Hollow Creek Painting, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "3698 Kingston Pike, Morristown, TN 37813",
+            "tin_type": "EIN",
+            "tin": "00-1538552",
+            "signed": true,
+            "signer": "Andre Pruitt",
+            "signed_date": "09/07/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S12_hollow-creek-painting/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Hollow Creek Painting, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 46080.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Andre Pruitt",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S12-11",
+      "amount_due": 46080.0
+    },
+    {
+      "sub_id": "S13",
+      "case": "P2",
+      "scenario": "General liability limit too low ($500K)",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "GL_LIMIT_LOW"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S13_riverbend-flooring/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/15/2026",
+            "certificate_number": "CERT-67433",
+            "producer": "Blue Ridge Risk Partners",
+            "producer_contact": "Jared Sato",
+            "producer_phone": "865-555-0212",
+            "producer_email": "certs@blue-ridge-risk-partners.example.com",
+            "insured_name": "Riverbend Flooring, Inc.",
+            "insured_address": "4486 Old Maryville Rd, Knoxville, TN 37919",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-974244",
+              "eff": "03/08/2026",
+              "exp": "03/08/2027",
+              "each_occurrence": 500000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 500000,
+              "general_aggregate": 1000000,
+              "products_agg": 1000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-669605",
+              "eff": "03/08/2026",
+              "exp": "03/08/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-837715",
+              "eff": "03/08/2026",
+              "exp": "03/08/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-741390",
+              "eff": "03/08/2026",
+              "exp": "03/08/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S13_riverbend-flooring/w9.pdf",
+          "truth": {
+            "legal_name": "Riverbend Flooring, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "4486 Old Maryville Rd, Knoxville, TN 37919",
+            "tin_type": "EIN",
+            "tin": "00-4567281",
+            "signed": true,
+            "signer": "Leah Sato",
+            "signed_date": "09/01/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S13_riverbend-flooring/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Riverbend Flooring, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 25920.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Leah Sato",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S13-11",
+      "amount_due": 25920.0
+    },
+    {
+      "sub_id": "S14",
+      "case": "P3",
+      "scenario": "Contractor not named as additional insured",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "ADDL_INSURED_MISSING"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S14_iron-gap-site-utilities/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/16/2026",
+            "certificate_number": "CERT-45697",
+            "producer": "Tennessee Valley Insurance Group",
+            "producer_contact": "Wes Cole",
+            "producer_phone": "865-555-0213",
+            "producer_email": "certs@tennessee-valley-insurance-group.example.com",
+            "insured_name": "Iron Gap Site Utilities, LLC",
+            "insured_address": "7617 Clinton Hwy, Maryville, TN 37801",
+            "insurers": {
+              "A": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": false,
+              "subr_wvd": true,
+              "policy": "CGL-395442",
+              "eff": "05/04/2026",
+              "exp": "05/04/2027",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": false,
+              "subr_wvd": true,
+              "policy": "BAP-734210",
+              "eff": "05/04/2026",
+              "exp": "05/04/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-320861",
+              "eff": "05/04/2026",
+              "exp": "05/04/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-313487",
+              "eff": "05/04/2026",
+              "exp": "05/04/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Coverage applies to operations of the named insured. No additional insured status granted.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S14_iron-gap-site-utilities/w9.pdf",
+          "truth": {
+            "legal_name": "Iron Gap Site Utilities, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "7617 Clinton Hwy, Maryville, TN 37801",
+            "tin_type": "EIN",
+            "tin": "00-5137722",
+            "signed": true,
+            "signer": "Victor Morales",
+            "signed_date": "07/17/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S14_iron-gap-site-utilities/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Iron Gap Site Utilities, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 28080.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Victor Morales",
+            "signer_title": "Owner",
+            "signed_date": "12/09/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S14-11",
+      "amount_due": 28080.0
+    },
+    {
+      "sub_id": "S15",
+      "case": "P4",
+      "scenario": "W-9 missing",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "W9_MISSING"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S15_highland-glass-glazing/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/25/2026",
+            "certificate_number": "CERT-53719",
+            "producer": "Cumberland Commercial Insurance",
+            "producer_contact": "Owen Brooks",
+            "producer_phone": "865-555-0214",
+            "producer_email": "certs@cumberland-commercial-insurance.example.com",
+            "insured_name": "Highland Glass & Glazing, LLC",
+            "insured_address": "4404 Rutledge Pike, Oak Ridge, TN 37830",
+            "insurers": {
+              "A": {
+                "name": "Lantern Specialty Insurance Co.",
+                "naic": "99542"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-908577",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-237174",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-768061",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-269430",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": null,
+        "lien_waiver": {
+          "file": "S15_highland-glass-glazing/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Highland Glass & Glazing, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 86400.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Nina Ivers",
+            "signer_title": "Owner",
+            "signed_date": "12/08/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S15-11",
+      "amount_due": 86400.0
+    },
+    {
+      "sub_id": "S16",
+      "case": "P5",
+      "scenario": "W-9 not signed",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "W9_UNSIGNED"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S16_tri-county-earthwork/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/02/2026",
+            "certificate_number": "CERT-86350",
+            "producer": "Appalachian Surety & Risk",
+            "producer_contact": "Hannah Jenkins",
+            "producer_phone": "865-555-0215",
+            "producer_email": "certs@appalachian-surety-risk.example.com",
+            "insured_name": "Tri-County Earthwork, Inc.",
+            "insured_address": "8448 Alcoa Hwy, Lenoir City, TN 37771",
+            "insurers": {
+              "A": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "B": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-679364",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-255287",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-550664",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-143860",
+              "eff": "03/03/2026",
+              "exp": "03/03/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S16_tri-county-earthwork/w9.pdf",
+          "truth": {
+            "legal_name": "Tri-County Earthwork, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "8448 Alcoa Hwy, Lenoir City, TN 37771",
+            "tin_type": "EIN",
+            "tin": "00-2839607",
+            "signed": false,
+            "signer": "",
+            "signed_date": ""
+          }
+        },
+        "lien_waiver": {
+          "file": "S16_tri-county-earthwork/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Tri-County Earthwork, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 56160.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Jared Bennett",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S16-11",
+      "amount_due": 56160.0
+    },
+    {
+      "sub_id": "S17",
+      "case": "P6",
+      "scenario": "Lien waiver amount does not match payment due",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "WAIVER_AMOUNT_MISMATCH"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S17_northshore-insulation/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/10/2026",
+            "certificate_number": "CERT-97416",
+            "producer": "Blue Ridge Risk Partners",
+            "producer_contact": "Asha Lin",
+            "producer_phone": "865-555-0216",
+            "producer_email": "certs@blue-ridge-risk-partners.example.com",
+            "insured_name": "Northshore Insulation, LLC",
+            "insured_address": "7016 Chapman Hwy, Sevierville, TN 37862",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-207786",
+              "eff": "09/02/2026",
+              "exp": "09/02/2027",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-470858",
+              "eff": "09/02/2026",
+              "exp": "09/02/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-918011",
+              "eff": "09/02/2026",
+              "exp": "09/02/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-750810",
+              "eff": "09/02/2026",
+              "exp": "09/02/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S17_northshore-insulation/w9.pdf",
+          "truth": {
+            "legal_name": "Northshore Insulation, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "7016 Chapman Hwy, Sevierville, TN 37862",
+            "tin_type": "EIN",
+            "tin": "00-8852574",
+            "signed": true,
+            "signer": "Asha Nair",
+            "signed_date": "06/08/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S17_northshore-insulation/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Northshore Insulation, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 27650.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Asha Nair",
+            "signer_title": "Owner",
+            "signed_date": "12/04/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S17-11",
+      "amount_due": 32400.0
+    },
+    {
+      "sub_id": "S18",
+      "case": "P7",
+      "scenario": "Lien waiver covers the wrong billing period",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "WAIVER_PERIOD_MISMATCH"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S18_keystone-specialties/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/10/2026",
+            "certificate_number": "CERT-44970",
+            "producer": "Tennessee Valley Insurance Group",
+            "producer_contact": "Luis Hollis",
+            "producer_phone": "865-555-0217",
+            "producer_email": "certs@tennessee-valley-insurance-group.example.com",
+            "insured_name": "Keystone Specialties, Inc.",
+            "insured_address": "9164 Lovell Rd, Morristown, TN 37813",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-266931",
+              "eff": "03/06/2026",
+              "exp": "03/06/2027",
+              "each_occurrence": 2000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 2000000,
+              "general_aggregate": 4000000,
+              "products_agg": 4000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-925622",
+              "eff": "03/06/2026",
+              "exp": "03/06/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-835343",
+              "eff": "03/06/2026",
+              "exp": "03/06/2027",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-501124",
+              "eff": "03/06/2026",
+              "exp": "03/06/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S18_keystone-specialties/w9.pdf",
+          "truth": {
+            "legal_name": "Keystone Specialties, Inc.",
+            "business_name": "",
+            "tax_classification": "C corporation",
+            "address": "9164 Lovell Rd, Morristown, TN 37813",
+            "tin_type": "EIN",
+            "tin": "00-6707197",
+            "signed": true,
+            "signer": "Wes Cole",
+            "signed_date": "05/28/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S18_keystone-specialties/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "conditional_progress",
+            "claimant": "Keystone Specialties, Inc.",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "10/31/2026",
+            "amount": 19980.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Wes Cole",
+            "signer_title": "Owner",
+            "signed_date": "12/09/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S18-11",
+      "amount_due": 19980.0
+    },
+    {
+      "sub_id": "S19",
+      "case": "P8",
+      "scenario": "Unconditional waiver signed before payment",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "WAIVER_WRONG_TYPE"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S19_parkway-paving-striping/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/11/2026",
+            "certificate_number": "CERT-13101",
+            "producer": "Cumberland Commercial Insurance",
+            "producer_contact": "Asha Jenkins",
+            "producer_phone": "865-555-0218",
+            "producer_email": "certs@cumberland-commercial-insurance.example.com",
+            "insured_name": "Parkway Paving & Striping, LLC",
+            "insured_address": "7223 Middlebrook Pike, Knoxville, TN 37919",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Harbor Light Casualty Company",
+                "naic": "99214"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-792094",
+              "eff": "09/15/2026",
+              "exp": "09/15/2027",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-302511",
+              "eff": "09/15/2026",
+              "exp": "09/15/2027",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-517821",
+              "eff": "09/15/2026",
+              "exp": "09/15/2027",
+              "each_occurrence": 5000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-392136",
+              "eff": "09/15/2026",
+              "exp": "09/15/2027",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S19_parkway-paving-striping/w9.pdf",
+          "truth": {
+            "legal_name": "Parkway Paving & Striping, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "7223 Middlebrook Pike, Knoxville, TN 37919",
+            "tin_type": "EIN",
+            "tin": "00-5418934",
+            "signed": true,
+            "signer": "Carmen Duarte",
+            "signed_date": "05/25/2026"
+          }
+        },
+        "lien_waiver": {
+          "file": "S19_parkway-paving-striping/lien_waiver.pdf",
+          "truth": {
+            "waiver_type": "unconditional_progress",
+            "claimant": "Parkway Paving & Striping, LLC",
+            "customer": "Harborline Construction Group, Inc.",
+            "owner": "Maplewood County Board of Education",
+            "project_name": "Maplewood Middle School Gymnasium Addition",
+            "job_location": "410 Schoolhouse Ln, Maplewood, TN 37999",
+            "through_date": "11/30/2026",
+            "amount": 22455.0,
+            "exceptions": "None",
+            "signed": true,
+            "signer": "Carmen Duarte",
+            "signer_title": "Owner",
+            "signed_date": "12/06/2026"
+          }
+        }
+      },
+      "pay_app_id": "PA-HCG-2611-S19-11",
+      "amount_due": 22455.0
+    },
+    {
+      "sub_id": "S20",
+      "case": "P9",
+      "scenario": "Insurance expired AND lien waiver missing",
+      "expected_decision": "HOLD",
+      "expected_reasons": [
+        "COI_EXPIRED",
+        "WAIVER_MISSING"
+      ],
+      "documents": {
+        "coi": {
+          "file": "S20_elm-street-casework/coi.pdf",
+          "layout": "A",
+          "scanned": false,
+          "unreadable_fields": [],
+          "truth": {
+            "date_issued": "11/09/2026",
+            "certificate_number": "CERT-33405",
+            "producer": "Appalachian Surety & Risk",
+            "producer_contact": "Andre Jenkins",
+            "producer_phone": "865-555-0219",
+            "producer_email": "certs@appalachian-surety-risk.example.com",
+            "insured_name": "Elm Street Casework, LLC",
+            "insured_address": "8417 Asheville Hwy, Maryville, TN 37801",
+            "insurers": {
+              "A": {
+                "name": "Old Mill Indemnity Corp.",
+                "naic": "99327"
+              },
+              "B": {
+                "name": "Granite Peak Mutual Insurance Co.",
+                "naic": "99101"
+              },
+              "C": {
+                "name": "Bridgewater Workers Comp Mutual",
+                "naic": "99438"
+              }
+            },
+            "gl": {
+              "ltr": "A",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "CGL-708792",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "each_occurrence": 1000000,
+              "damage_rented": 100000,
+              "med_exp": 5000,
+              "personal_adv": 1000000,
+              "general_aggregate": 2000000,
+              "products_agg": 2000000
+            },
+            "auto": {
+              "ltr": "B",
+              "addl_insd": true,
+              "subr_wvd": true,
+              "policy": "BAP-378361",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "combined_single_limit": 1000000
+            },
+            "umbrella": {
+              "ltr": "A",
+              "policy": "UMB-140115",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "each_occurrence": 2000000
+            },
+            "wc": {
+              "ltr": "C",
+              "subr_wvd": true,
+              "policy": "WC-725550",
+              "eff": "12/01/2025",
+              "exp": "12/01/2026",
+              "statutory": true,
+              "el_each_accident": 1000000,
+              "el_disease_employee": 1000000,
+              "el_disease_policy": 1000000
+            },
+            "description": "Re: Maplewood Middle School Gymnasium Addition, Project HCG-2611. Harborline Construction Group, Inc. and the Owner are included as additional insureds on a primary and non-contributory basis with respect to general liability as required by written contract.",
+            "certificate_holder": "Harborline Construction Group, Inc., 1200 Commerce Blvd, Maplewood, TN 37999"
+          }
+        },
+        "w9": {
+          "file": "S20_elm-street-casework/w9.pdf",
+          "truth": {
+            "legal_name": "Elm Street Casework, LLC",
+            "business_name": "",
+            "tax_classification": "LLC - S corporation",
+            "address": "8417 Asheville Hwy, Maryville, TN 37801",
+            "tin_type": "EIN",
+            "tin": "00-3564217",
+            "signed": true,
+            "signer": "Eli Fenwick",
+            "signed_date": "08/12/2026"
+          }
+        },
+        "lien_waiver": null
+      },
+      "pay_app_id": "PA-HCG-2611-S20-11",
+      "amount_due": 21600.0
+    }
+  ]
+}

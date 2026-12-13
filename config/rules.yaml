@@ -1,0 +1,61 @@
+# Subcontractor compliance rules (fictional general contractor)
+# ------------------------------------------------------------------
+# ASSUMPTIONS: these values are typical for a commercial general
+# contractor, NOT any real company's confirmed requirements. Finance can change
+# any number here without touching code.
+
+company:
+  legal_name: "Harborline Construction Group, Inc."
+  # Names the agent accepts as the contractor on certificates
+  name_aliases:
+    - "Harborline Construction Group, Inc."
+    - "Harborline Construction Group Inc"
+    - "Harborline Construction Group"
+
+insurance:                       # Certificate of Insurance (COI)
+  general_liability:
+    each_occurrence_min: 1000000   # $1M per incident
+    aggregate_min: 2000000         # $2M total per policy period
+    additional_insured_required: true
+  auto_liability:
+    combined_single_limit_min: 1000000
+  workers_comp:
+    statutory_required: true
+    employers_liability_each_accident_min: 500000
+  certificate_holder_must_be_contractor: true
+  expiry:
+    warn_if_expires_within_days: 30   # pay, but start chasing renewal
+    urgent_if_expires_within_days: 7
+
+w9:
+  required: true
+  must_be_signed: true
+  legal_name_must_match_vendor: true
+  tin_required: true
+
+lien_waiver:
+  required_for_each_pay_app: true
+  # Payment has not been made yet, so the waiver must be CONDITIONAL.
+  # An UNCONDITIONAL waiver signed before payment is a red flag.
+  allowed_types_before_payment: ["conditional_progress"]
+  amount_must_equal_payment_due: true
+  amount_tolerance_dollars: 0.01
+  through_date_must_equal_billing_period_end: true
+  must_be_signed: true
+  project_must_match: true
+
+name_matching:
+  # Used for ALL name checks: W-9 legal name, COI insured name, certificate holder.
+  # similarity >= min_similarity and < 1.0  -> close but not identical: WARN, a person glances at it
+  # similarity <  min_similarity            -> treated as a different company: HOLD
+  min_similarity: 0.85
+
+extraction:
+  # If the AI is less sure than this about any field a rule depends on,
+  # the agent does NOT guess: the pay app goes on HOLD for a person.
+  min_confidence_for_decision: 0.80
+
+decisions:
+  ready: "READY"            # OK to pay
+  ready_with_warning: "WARN"  # OK to pay, flag for follow-up
+  hold: "HOLD"              # do not pay until fixed
