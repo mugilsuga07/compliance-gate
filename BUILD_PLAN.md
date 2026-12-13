@@ -243,6 +243,8 @@ W-9 TIN never stored in full (assert no 9-digit TIN in `extracted_fields`).
 | ADDL_INSURED_MISSING | HOLD | NOT (`gl.addl_insd` is true OR `description_names_contractor_as_additional_insured` is true) |
 | CERT_HOLDER_WRONG | HOLD | certificate holder similarity to every contractor alias < `name_matching.min_similarity` |
 | INSURED_NAME_MISMATCH | HOLD | COI insured similarity to vendor < `name_matching.min_similarity` |
+| CERT_HOLDER_NAME_CLOSE | WARN | `min_similarity` ≤ best similarity(certificate holder, contractor aliases) < 1.0 |
+| INSURED_NAME_CLOSE | WARN | `min_similarity` ≤ similarity(COI insured, vendor name) < 1.0 |
 | W9_MISSING | HOLD | no w9.pdf |
 | W9_UNSIGNED | HOLD | `signed` false |
 | W9_TIN_MISSING | HOLD | `tin_present` false |
@@ -303,6 +305,8 @@ S20 email mentions both problems; no email contains a full TIN.
     New decisions are appended (a new row per run, never overwritten); approvals, email drafts and the
     audit log are kept. The review app and reports always use the **latest** decision per pay app and show
     any earlier approval for the same pay app.
+  - An earlier approval **lapses** if a later run changes the pay app to HOLD, or adds a HOLD reason the reviewer
+    had not seen when they overrode it. A lapsed approval never produces a QuickBooks bill; a person must decide again.
 
 **Done when:** mock run shows 20/20, false READY = 0.
 **[USER]** Then ask the user to put their OpenAI key in `.env` (if not already there) and run

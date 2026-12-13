@@ -6,6 +6,7 @@ import subprocess
 import sys
 
 from gate import db
+from gate.decide import decide_all
 from gate.extract import cost_line, extract_all
 from gate.providers import ProviderConfigError
 from gate.settings import Settings, load_settings
@@ -24,13 +25,19 @@ def cmd_extract(settings: Settings) -> None:
     print(cost_line(settings, s))
 
 
+def cmd_decide(settings: Settings) -> None:
+    """Apply the rules to every pay app."""
+    counts = decide_all(settings, db.connect(settings.db_path))
+    print("decide:  " + ", ".join(f"{counts[d]} {d}" for d in ("READY", "WARN", "HOLD")))
+
+
 def cmd_models(settings: Settings) -> None:
     """List the OpenAI models this key can use."""
     from gate.providers.openai_provider import list_models
     print("\n".join(list_models(settings)))
 
 
-COMMANDS = {"init": cmd_init, "extract": cmd_extract, "models": cmd_models}
+COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "models": cmd_models}
 
 
 def main() -> int:
