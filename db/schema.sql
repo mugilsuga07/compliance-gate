@@ -62,7 +62,10 @@ CREATE TABLE extraction_runs (
     started_at      TEXT NOT NULL,
     finished_at     TEXT,
     status          TEXT NOT NULL CHECK (status IN ('running', 'ok', 'error')),
-    error           TEXT
+    error           TEXT,
+    from_cache      INTEGER NOT NULL DEFAULT 0,        -- 1 = reused an earlier reading, cost nothing
+    input_tokens    INTEGER NOT NULL DEFAULT 0,        -- billed on this run (0 when cached)
+    output_tokens   INTEGER NOT NULL DEFAULT 0
 );
 
 -- Each value the AI read, with how sure it was and where it found it
@@ -106,6 +109,7 @@ CREATE TABLE email_drafts (
     vendor_id    TEXT NOT NULL REFERENCES subcontractors(vendor_id),
     decision_id  INTEGER REFERENCES decisions(decision_id),
     to_addr      TEXT NOT NULL,
+    cc_addr      TEXT,                                 -- insurance agent, for certificate problems
     subject      TEXT NOT NULL,
     body         TEXT NOT NULL,
     status       TEXT NOT NULL DEFAULT 'draft'
