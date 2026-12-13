@@ -1,0 +1,6 @@
+# Used only for the cost estimate printed after a run.
+# Standard prices read from OpenAI's public pricing page on 2026-12-12. Prices change: check before relying on them.
+usd_per_million_tokens:
+  gpt-6-luna:    {input: 0.10, output: 0.50}
+  gpt-6.2-sol:   {input: 2.00, output: 10.00}
+  gpt-6.3-astra: {input: 8.00, output: 40.00}
