@@ -1,0 +1,9 @@
+# Inputs for the hours-saved estimate.
+# EVERY NUMBER HERE IS AN ASSUMPTION, not a measurement. Replace them with your own, then run "make run".
+
+manual_minutes_per_document_check: 10   # ASSUMPTION: open one document, check it by hand, update the tracker
+documents_per_month: 60                 # ASSUMPTION: 20 bills a month with 3 documents each
+manual_minutes_per_chase_email: 10      # ASSUMPTION: work out what is wrong and write one email
+emails_per_month: 13                    # ASSUMPTION: matches the 13 drafts in the sample month
+review_minutes_per_pay_app: 5           # ASSUMPTION: a person still reviews every bill in the app
+pay_apps_per_month: 20                  # ASSUMPTION: one project's bills for one month

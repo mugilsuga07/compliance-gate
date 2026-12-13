@@ -7,6 +7,7 @@ import sys
 
 from gate import db
 from gate.decide import decide_all
+from gate.docs import update_docs
 from gate.evaluate import evaluate, headline
 from gate.extract import cost_line, extract_all
 from gate.providers import ProviderConfigError
@@ -47,9 +48,14 @@ def cmd_eval(settings: Settings) -> None:
     print(f"eval:    {headline(result)} ({', '.join(result['models'])}). See outputs/eval_report.md")
 
 
+def cmd_docs(settings: Settings) -> None:
+    """Copy the latest results into the README and one-pager."""
+    print(f"docs:    results updated in {', '.join(update_docs(settings))}")
+
+
 def cmd_all(settings: Settings) -> None:
     """Everything except rebuilding the database."""
-    for step in (cmd_extract, cmd_decide, cmd_report, cmd_eval):
+    for step in (cmd_extract, cmd_decide, cmd_report, cmd_eval, cmd_docs):
         step(settings)
 
 
@@ -65,7 +71,7 @@ def cmd_models(settings: Settings) -> None:
     print("\n".join(list_models(settings)))
 
 
-COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "eval": cmd_eval,
+COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "eval": cmd_eval, "docs": cmd_docs,
             "all": cmd_all, "qbo": cmd_qbo, "models": cmd_models}
 
 

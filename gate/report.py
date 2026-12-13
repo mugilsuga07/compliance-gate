@@ -18,6 +18,7 @@ from openpyxl.worksheet.worksheet import Worksheet
 
 from gate import db
 from gate.decide import load_facts
+from gate.hours import estimate
 from gate.messages import DOC_LABELS, FIELD_LABELS, how_to_fix, long_date, plural_days
 from gate.parsing import format_cents, parse_cents, parse_date
 from gate.review import approval_status
@@ -278,6 +279,8 @@ def write_weekly_summary(settings: Settings, con: sqlite3.Connection, lines: lis
     sections.append(("Emails waiting for your approval", ["Vendor", "To", "Subject"],
                      [[d["vendor_name"], d["to_addr"], d["subject"]] for d in current_drafts(con)
                       if d["status"] == "draft"], "None."))
+    sections.append(("Estimated hours saved (based on assumptions)", ["Per month", "Hours"],
+                     estimate(settings.root / "config" / "hours.yaml").rows(), ""))
 
     title = f"Subcontractor payments: week of {long_date(settings.as_of)}"
     n, cents = count["HOLD"]
