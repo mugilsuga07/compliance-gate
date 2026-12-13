@@ -60,7 +60,8 @@ class OpenAIProvider:
 
 def list_models(settings: Settings) -> list[str]:
     """General-purpose GPT models available to this key, newest first."""
-    skip = ("audio", "realtime", "image", "tts", "transcribe", "search", "instruct", "codex", "embedding")
+    skip = ("audio", "realtime", "image", "tts", "transcribe", "search", "instruct", "codex", "embedding",
+            "live", "healthcare")
     try:
         models = make_client(settings).models.list().data
     except openai.OpenAIError as exc:

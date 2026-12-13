@@ -34,8 +34,11 @@ Results are written to `outputs/`. Start with `weekly_summary.html`, `tracker.xl
 | Decisions correct | 20 of 20 |
 | False READY (would have paid a bill that should be held) | 0 |
 | Exact list of reasons correct | 20 of 20 |
+| Fields read correctly: insurance certificate | 260 of 260 |
+| Fields read correctly: W-9 | 95 of 95 |
+| Fields read correctly: lien waiver | 133 of 133 |
 
-Latest run: **mock mode**. This proves the rules, reports and app work. It says nothing about how well an AI model reads the documents; that needs a run with a real model.
+Latest run: gpt-6-luna, prompt v1, fictional documents.
 <!-- results:end -->
 
 ## Using a real AI model
