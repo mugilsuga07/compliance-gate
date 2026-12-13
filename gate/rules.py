@@ -11,7 +11,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import date
 from typing import Any, TypeVar
 
-from gate.messages import DOC_LABELS, FIELD_LABELS, explain, long_date, plural_days
+from gate.messages import DOC_LABELS, FIELD_LABELS, explain, join_words, long_date, plural_days
 from gate.names import normalise, same_project, similarity
 from gate.parsing import format_cents, parse_bool, parse_cents, parse_date
 
@@ -171,9 +171,13 @@ def _check_workers_comp(c: _Checker, f: DocumentFacts, wc: Mapping[str, Any]) ->
 def _check_expiry(c: _Checker, f: DocumentFacts, policies: Mapping[str, str], windows: Mapping[str, int],
                   as_of: date) -> None:
     dates = {name: c.read("coi", f, name, parse_date) for name in policies}
-    expired = [f"{policies[n]} ended {long_date(d)}" for n, d in dates.items() if d and d < as_of]
+    expired: dict[date, list[str]] = {}
+    for name, d in dates.items():
+        if d and d < as_of:
+            expired.setdefault(d, []).append(policies[name])
     if expired:
-        c.add("COI_EXPIRED", HOLD, "coi", policies=", ".join(expired))
+        c.add("COI_EXPIRED", HOLD, "coi", policies="; ".join(
+            f"{join_words(names)} ended {long_date(d)}" for d, names in sorted(expired.items())))
         return
     known = [d for d in dates.values() if d]
     if len(known) < len(dates):

@@ -9,6 +9,7 @@ from gate import db
 from gate.decide import decide_all
 from gate.extract import cost_line, extract_all
 from gate.providers import ProviderConfigError
+from gate.report import build_all
 from gate.settings import Settings, load_settings
 
 
@@ -31,13 +32,20 @@ def cmd_decide(settings: Settings) -> None:
     print("decide:  " + ", ".join(f"{counts[d]} {d}" for d in ("READY", "WARN", "HOLD")))
 
 
+def cmd_report(settings: Settings) -> None:
+    """Write the tracker, email drafts, summary, Teams card and audit export."""
+    paths = build_all(settings, db.connect(settings.db_path))
+    emails = sum(p.suffix == ".eml" for p in paths)
+    print(f"report:  {len(paths)} files in outputs/, including {emails} email drafts (nothing was sent)")
+
+
 def cmd_models(settings: Settings) -> None:
     """List the OpenAI models this key can use."""
     from gate.providers.openai_provider import list_models
     print("\n".join(list_models(settings)))
 
 
-COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "models": cmd_models}
+COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "models": cmd_models}
 
 
 def main() -> int:

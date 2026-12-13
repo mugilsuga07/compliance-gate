@@ -134,3 +134,8 @@ def long_date(value: Any) -> str:
 
 def plural_days(days: int) -> str:
     return "0 days (today)" if days == 0 else f"{days} day{'' if days == 1 else 's'}"
+
+
+def join_words(words: list[str]) -> str:
+    """['a', 'b', 'c'] -> 'a, b and c'."""
+    return words[0] if len(words) == 1 else f"{', '.join(words[:-1])} and {words[-1]}"
