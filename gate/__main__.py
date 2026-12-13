@@ -10,6 +10,7 @@ from gate.decide import decide_all
 from gate.evaluate import evaluate, headline
 from gate.extract import cost_line, extract_all
 from gate.providers import ProviderConfigError
+from gate.qbo import send_approved_bills
 from gate.report import build_all
 from gate.settings import Settings, load_settings
 
@@ -52,6 +53,12 @@ def cmd_all(settings: Settings) -> None:
         step(settings)
 
 
+def cmd_qbo(settings: Settings) -> None:
+    """Write simulated QuickBooks bills for approved pay apps."""
+    sent = send_approved_bills(settings, db.connect(settings.db_path))
+    print(f"qbo:     {len(sent)} simulated bills in outputs/qbo_mock/ (nothing was sent to QuickBooks)")
+
+
 def cmd_models(settings: Settings) -> None:
     """List the OpenAI models this key can use."""
     from gate.providers.openai_provider import list_models
@@ -59,7 +66,7 @@ def cmd_models(settings: Settings) -> None:
 
 
 COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "eval": cmd_eval,
-            "all": cmd_all, "models": cmd_models}
+            "all": cmd_all, "qbo": cmd_qbo, "models": cmd_models}
 
 
 def main() -> int:
