@@ -7,6 +7,7 @@ import sys
 
 from gate import db
 from gate.decide import decide_all
+from gate.evaluate import evaluate, headline
 from gate.extract import cost_line, extract_all
 from gate.providers import ProviderConfigError
 from gate.report import build_all
@@ -23,7 +24,7 @@ def cmd_extract(settings: Settings) -> None:
     con = db.connect(settings.db_path)
     s = extract_all(settings, con)
     print(f"extract: {s.documents} documents, {s.from_cache} from cache, {s.errors} errors ({settings.model})")
-    print(cost_line(settings, s))
+    print(f"         {cost_line(settings, s)}")
 
 
 def cmd_decide(settings: Settings) -> None:
@@ -39,13 +40,26 @@ def cmd_report(settings: Settings) -> None:
     print(f"report:  {len(paths)} files in outputs/, including {emails} email drafts (nothing was sent)")
 
 
+def cmd_eval(settings: Settings) -> None:
+    """Compare with the answer key."""
+    result = evaluate(settings, db.connect(settings.db_path))
+    print(f"eval:    {headline(result)} ({', '.join(result['models'])}). See outputs/eval_report.md")
+
+
+def cmd_all(settings: Settings) -> None:
+    """Everything except rebuilding the database."""
+    for step in (cmd_extract, cmd_decide, cmd_report, cmd_eval):
+        step(settings)
+
+
 def cmd_models(settings: Settings) -> None:
     """List the OpenAI models this key can use."""
     from gate.providers.openai_provider import list_models
     print("\n".join(list_models(settings)))
 
 
-COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "models": cmd_models}
+COMMANDS = {"init": cmd_init, "extract": cmd_extract, "decide": cmd_decide, "report": cmd_report, "eval": cmd_eval,
+            "all": cmd_all, "models": cmd_models}
 
 
 def main() -> int:
