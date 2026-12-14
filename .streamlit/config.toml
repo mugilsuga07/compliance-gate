@@ -3,4 +3,12 @@ gatherUsageStats = false
 
 [theme]
 base = "light"
-primaryColor = "#44546A"
+primaryColor = "#1c1b19"
+textColor = "#1c1b19"
+secondaryBackgroundColor = "#f3f1ec"
+
+[theme.sidebar]
+backgroundColor = "#1c1b19"
+secondaryBackgroundColor = "#35332f"
+textColor = "#ffffff"
+primaryColor = "#ffffff"

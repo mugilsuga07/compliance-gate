@@ -5,6 +5,22 @@ insurance certificate, W-9 and lien waiver, then marks each bill **READY**, **WA
 with every reason. The AI only reads; plain Python rules decide, and a person approves every payment and every email.
 All companies, people and documents are fictional.
 
+![Dashboard sorting 20 bills into ready, warn and hold](docs/work_sample/dashboard.jpg)
+
+## Screenshots
+
+**A smudged date is left blank and held, not guessed.** The document sits next to the values read from it.
+
+![Smudged certificate beside the extracted values](docs/work_sample/smudge.jpg)
+
+**A held bill can't be released without a written reason.**
+
+![Held bill refusing an override without a reason](docs/work_sample/override.jpg)
+
+**The follow-up email is drafted, and a person approves it.**
+
+![Drafted email to a subcontractor](docs/work_sample/email.jpg)
+
 ## Quickstart
 
 Needs Python 3.11 or newer. No API key is needed for the default mock mode.
@@ -90,10 +106,6 @@ An estimate, not a measurement: every input is an assumption in `config/hours.ya
 | `data/`, `scripts/`, `db/` | Fictional data, its generator and the database schema |
 | `docs/` | One-pager, automation card, assumptions, architecture, demo script |
 | `tests/` | Automated tests |
-
-## Screenshots
-
-_To be added: dashboard, a held bill with its evidence, an email draft._
 
 ## Next step: real QuickBooks sandbox (future work)
 

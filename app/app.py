@@ -15,10 +15,17 @@ from gate import db, review
 from gate.messages import DOC_LABELS, FIELD_LABELS
 from gate.parsing import format_cents
 from gate.pdf import PdfContent, read_pdf
-from gate.report import FILLS, MEANING, Line, current_drafts, load_lines, totals, write_eml_files
+from gate.report import MEANING, Line, current_drafts, load_lines, totals, write_eml_files
 from gate.settings import ROOT, Settings, load_settings
 
-BADGE = {"READY": "green", "WARN": "orange", "HOLD": "red"}
+# Solid decision colours: background, text
+SOLID = {"READY": ("#1b7f4b", "#fff"), "WARN": ("#ffc933", "#1c1b19"), "HOLD": ("#c8202f", "#fff")}
+STYLE = "<style>.stMainBlockContainer{padding-top:2.6rem;max-width:1240px}h1{padding-top:0}" + "".join(
+    f".st-key-total-{d} [data-testid=stMetric],.st-key-verdict-{d}{{background:{bg};border:0;border-radius:10px}}"
+    f".st-key-total-{d} [data-testid=stMetric] *,.st-key-verdict-{d} *{{color:{fg}}}"
+    f".st-key-total-{d} [data-testid=stMetricDelta]>div,.st-key-total-{d} [data-testid=stMetricDelta]{{background:none;padding:0}}"
+    f".st-key-total-{d} [data-testid=stMetricValue]{{font-weight:700}}"
+    f".st-key-verdict-{d}{{padding:18px 22px;gap:.3rem}}" for d, (bg, fg) in SOLID.items()) + "</style>"
 
 
 def safe(text: str) -> str:
@@ -42,7 +49,8 @@ def dashboard(lines: list[Line]) -> None:
     st.title("Payments this month")
     columns = st.columns(3)
     for column, (decision, (count, cents)) in zip(columns, totals(lines).items()):
-        column.metric(f"{decision}: {MEANING[decision].lower()}", format_cents(cents), f"{count} bills",
+        with column.container(key=f"total-{decision}"):
+            st.metric(f"{decision}: {MEANING[decision].lower()}", format_cents(cents), f"{count} bills",
                       delta_color="off", delta_arrow="off", border=True)
 
     left, right = st.columns(2)
@@ -56,7 +64,7 @@ def dashboard(lines: list[Line]) -> None:
     table = pd.DataFrame([{
         "Vendor": x.row["vendor_name"], "Trade": x.row["trade"], "Amount due": x.cents / 100, "Decision": x.decision,
         "Review": x.review, "Why": " ".join(r["message"] for r in x.reasons) or "All checks passed"} for x in shown])
-    st.dataframe(table.style.map(lambda v: f"background-color: #{FILLS[v]}; color: #222", subset=["Decision"]),
+    st.dataframe(table.style.map(lambda v: f"background-color: {SOLID[v][0]}; color: {SOLID[v][1]}; font-weight: 700", subset=["Decision"]),
                  hide_index=True, width="stretch", height=min(740, 38 + 35 * len(shown)),
                  column_config={"Amount due": st.column_config.NumberColumn(format="dollar"),
                                 "Why": st.column_config.TextColumn(width="large")})
@@ -71,9 +79,9 @@ def bill_details(settings: Settings, con, lines: list[Line], reviewer: str) -> N
     line = by_id[chosen]
     status = review.approval_status(con, chosen)
 
-    st.subheader(safe(line.row["vendor_name"]))
-    st.markdown(f":{BADGE[line.decision]}-badge[{line.decision}] {MEANING[line.decision]} · "
-                f"{safe(format_cents(line.cents))} due · {safe(status.label)}")
+    with st.container(key=f"verdict-{line.decision}"):
+        st.subheader(safe(f"{line.decision}: {MEANING[line.decision].lower()}"), anchor=False)
+        st.markdown(f"**{safe(line.row['vendor_name'])}** · {safe(format_cents(line.cents))} due · {safe(status.label)}")
     if status.note:
         st.caption(f"Note: {safe(status.note)}")
     for r in line.reasons:
@@ -204,6 +212,7 @@ def audit_log(con) -> None:
 
 def main() -> None:
     st.set_page_config(page_title="Compliance Gate", layout="wide")
+    st.html(STYLE)
     settings = load_settings(Path(os.environ.get("GATE_ROOT", ROOT)))
     try:
         con = db.connect(settings.db_path)

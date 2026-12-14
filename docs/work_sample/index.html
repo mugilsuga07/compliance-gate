@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Subcontractor compliance agent</title>
+<meta name="claude:search" content="A work sample case study of an AI agent that checks subcontractor insurance certificates, W-9s and lien waivers before a contractor pays a bill. Shows one bill step by step, app screenshots, estimated time saved and accuracy tests. Bold construction-yellow page with black condensed type. Also known as a portfolio project page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171614);--ink:light-dark(#1c1b19,#f6f3ec);--soft:light-dark(#f3f1ec,#232120);--mute:light-dark(#5d5850,#b9b3a8);--yel:#ffc933;--blk:#1c1b19;--red:#c8202f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+header,section{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3,.n,.stamp{font-family:"Barlow Condensed","Arial Narrow",Arial,sans-serif;font-weight:800;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(42px,5.6vw,72px)}h2{font-size:clamp(34px,4.4vw,52px)}h3{font-size:clamp(25px,2.6vw,32px);font-weight:700}
+p{margin:.7em 0 0;max-width:60ch}img{display:block;width:100%;height:auto}
+.yel{background:var(--yel);color:var(--blk)}.soft{background:var(--soft)}
+.tape{height:22px;background:repeating-linear-gradient(-45deg,var(--blk) 0 22px,var(--yel) 22px 44px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero p{font-size:clamp(19px,1.8vw,22px);line-height:1.4}
+.fan{position:relative;aspect-ratio:1/.98}
+.fan img{position:absolute;width:58%;border:1px solid #0003;box-shadow:0 10px 24px #0004}
+.fan img:nth-child(1){left:0;top:9%;transform:rotate(-9deg)}.fan img:nth-child(2){right:0;top:8%;transform:rotate(8deg)}.fan img:nth-child(3){left:20%;top:2%;transform:rotate(-1deg)}
+.stamp{position:absolute;left:23%;bottom:11%;color:var(--red);background:#fffc;border:7px solid var(--red);border-radius:10px;font-size:clamp(50px,8vw,104px);padding:.04em .22em .08em;transform:rotate(-9deg)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.steps>div{background:var(--bg);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;color:var(--blk);text-align:center;padding:0}
+.pic img{height:100%;object-fit:cover;object-position:left center}.pic span{font:700 21px/1.25 Barlow,Arial,sans-serif;padding:0 16px}.pic small{display:block;font-size:15px;font-weight:500}
+.steps .t{padding:18px 18px 22px}.steps p{font-size:16.5px;margin-top:.4em}
+.shot{background:var(--blk);border-radius:14px;padding:10px;box-shadow:0 14px 34px #0003}.shot img{border-radius:7px}
+.pair{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 52px;align-items:center;margin-top:clamp(44px,6vw,84px)}
+.pair.r{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}.pair.r .shot{order:2}
+.time{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:30px 56px;align-items:center}
+.n{font-size:clamp(84px,13vw,168px);line-height:.85;display:block}
+.b{margin:0 0 18px}.b i{display:block;height:54px;background:var(--ink);border-radius:6px;margin-top:6px}.b i.y{background:var(--yel)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:34px 0 40px}.nums .n{font-size:clamp(58px,8.6vw,116px);margin-bottom:12px}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;border-top:4px solid var(--blk);padding-top:26px}
+.how p,.end p{font-size:17px}.end{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}
+.note{font-size:15px!important;color:var(--mute)}.yel .note{color:#3c3420}
+@media(max-width:820px){.hero,.pair,.pair.r,.time,.end,.how{grid-template-columns:minmax(0,1fr)}.pair.r .shot{order:0}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.fan{max-width:520px}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.nums{grid-template-columns:minmax(0,1fr);gap:22px}}
+</style></head><body>
+
+<header class="yel"><div class="in hero">
+<div><h1>I built an AI agent that stops risky payments before they go out</h1>
+<p>Contractors must check three documents before paying a subcontractor. This agent reads them, flags every problem and leaves the final call to a person.</p>
+<p class="note">A working prototype, tested on fictional companies and documents. Not yet used on live payments.</p></div>
+<div class="fan"><img src="doc_w9.jpg" alt="Sample W-9 form"><img src="doc_lien_waiver.jpg" alt="Sample lien waiver"><img src="doc_coi.jpg" alt="Sample insurance certificate with an ink smudge over one date"><span class="stamp">HOLD</span></div>
+</div></header>
+<div class="tape"></div>
+
+<section><div class="in time">
+<h2>One missed date can cost more than the bill</h2>
+<div><p style="margin-top:0">Is the insurance still valid? Is the W-9 signed? Does the lien waiver match this exact payment? Someone in finance checks all of it by hand, for every subcontractor, every month.</p>
+<p>If an expired policy or the wrong waiver slips through, the contractor carries the risk after the money has gone.</p></div>
+</div></section>
+
+<section class="soft"><div class="in">
+<h2>Follow one bill through the agent</h2>
+<div class="steps">
+<div><div class="pic"><img src="smudge_close.jpg" alt="Close-up of the smudged expiry date, with the other policies' dates readable below it"></div><div class="t"><h3>The AI reads</h3><p>An ink smudge covers the expiry date. The other policies' dates are right below it.</p></div></div>
+<div><div class="pic" style="background:#ffe699"><span>Expiry date: not read<small>10% confidence</small></span></div><div class="t"><h3>It won't guess</h3><p>It leaves the date blank instead of copying a neighbor. Every other value keeps its source.</p></div></div>
+<div><div class="pic" style="background:var(--red);color:#fff"><span style="font-size:27px">HOLD<small>Could not clearly read the expiry date</small></span></div><div class="t"><h3>Fixed rules decide</h3><p>Plain code makes the pay or hold call, not the AI. Unclear always means hold.</p></div></div>
+<div><div class="pic" style="background:var(--blk);color:#fff"><span>Keep on hold<small>or override with a written reason</small></span></div><div class="t"><h3>A person signs off</h3><p>Nothing is paid or emailed without approval, and every action is logged.</p></div></div>
+</div></div></section>
+
+<section><div class="in">
+<h2>The whole month on one screen</h2>
+<p>20 bills sorted into pay, follow up and hold, with the dollars and the reason for each.</p>
+<div class="shot" style="margin-top:28px"><img src="dashboard.jpg" alt="Dashboard showing $241,290 ready, $130,995 to follow up and $365,625 on hold, above a table of vendors"></div>
+<div class="pair"><div class="shot"><img src="smudge.jpg" alt="Smudged certificate beside the extracted values, with the unread expiry date highlighted"></div><div><h3>The proof sits next to the answer</h3><p>Reviewers see the page and the extracted values together. Anything unclear is highlighted.</p></div></div>
+<div class="pair r"><div class="shot"><img src="override.jpg" alt="Bill on hold for two problems. An override without a reason is refused"></div><div><h3>No quiet overrides</h3><p>It reports both problems on this bill, then refuses to release it until someone writes down why.</p></div></div>
+<div class="pair"><div class="shot"><img src="email.jpg" alt="Drafted email asking a subcontractor for two documents"></div><div><h3>The follow-up email is already written</h3><p>One friendly message lists everything that's missing. A person edits and approves it.</p></div></div>
+</div></section>
+
+<section class="soft"><div class="in time">
+<div><span class="n">10.5</span><h3>hours saved a month, estimated</h3></div>
+<div><div class="b">By hand: 12.2 hours<i style="width:100%"></i></div><div class="b">Reviewing the agent's work: 1.7 hours<i class="y" style="width:13.9%"></i></div>
+<p>My assumptions, for 20 bills: 10 minutes per document (60), 10 per follow-up email (13) and 5 to review each bill. It's an estimate, not a measured saving.</p>
+<p><strong>Measured:</strong> 58 documents read, checked and written up in about 50 seconds, for about 4 cents of AI usage.</p></div>
+</div></section>
+
+<div class="tape"></div>
+<section class="yel"><div class="in">
+<h2>How I know the output is right</h2>
+<div class="nums">
+<div><span class="n">20/20</span>decisions correct, with the exact reasons</div>
+<div><span class="n">0</span>bills cleared that should have been held</div>
+<div><span class="n">488/488</span>fields read correctly by the AI</div>
+</div>
+<div class="how">
+<div><h3>Answers set first</h3><p>20 test bills with known results were ready before the agent was built, including a crooked scan and a smudged date.</p></div>
+<div><h3>Hard cases repeated</h3><p>The AI re-read the smudged page 10 more times and the crooked scan 5 more. No wrong values.</p></div>
+<div><h3>Rules tested separately</h3><p>83 automated tests cover each rule, the approvals and the privacy checks. Tax IDs are masked on screen.</p></div>
+</div></div></section>
+
+<section><div class="in end">
+<div><h3>What's next</h3><p>Test it on real, messy documents, since these samples are cleaner than real life. Catch lien waivers signed by the wrong company. Add a login. Connect email and QuickBooks, which are only simulated today.</p></div>
+<div><h3>Built with</h3><p>Claude Code, from a written plan of rules, test cases and limits. An OpenAI vision model reads the documents; a Claude version is written but not yet tested. Python, SQLite and Streamlit.</p></div>
+</div></section>
+</body></html>
