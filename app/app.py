@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+import sqlite3
 import sys
 from pathlib import Path
 
@@ -17,6 +18,8 @@ from gate.parsing import format_cents
 from gate.pdf import PdfContent, read_pdf
 from gate.report import MEANING, Line, current_drafts, load_lines, totals, write_eml_files
 from gate.settings import ROOT, Settings, load_settings
+
+DEMO_SNAPSHOT = ROOT / "data" / "demo_snapshot.sqlite"       # saved results of the real OpenAI run
 
 # Solid decision colours: background, text
 SOLID = {"READY": ("#1b7f4b", "#fff"), "WARN": ("#ffc933", "#1c1b19"), "HOLD": ("#c8202f", "#fff")}
@@ -37,6 +40,20 @@ def finish(message: str) -> None:
     """Show a confirmation after the page reloads."""
     st.session_state["flash"] = message
     st.rerun()
+
+
+def demo_connection() -> sqlite3.Connection:
+    """A private in-memory copy of the saved results, so online visitors never see or change each other's work."""
+    if "demo_con" not in st.session_state:
+        # Streamlit runs each click on a new thread, but only one at a time per visitor
+        con = sqlite3.connect(":memory:", check_same_thread=False)
+        source = db.connect(DEMO_SNAPSHOT)
+        source.backup(con)
+        source.close()
+        con.row_factory = sqlite3.Row
+        con.execute("PRAGMA foreign_keys = ON")
+        st.session_state["demo_con"] = con
+    return st.session_state["demo_con"]
 
 
 @st.cache_data(show_spinner="Opening document…")
@@ -161,7 +178,7 @@ def show_document(settings: Settings, con, doc) -> None:
                    "should check them.")
 
 
-def email_drafts(settings: Settings, con, reviewer: str) -> None:
+def email_drafts(settings: Settings, con, reviewer: str, demo: bool) -> None:
     st.title("Email drafts")
     st.caption("Approving marks an email as ready. Nothing is ever sent from this app.")
     drafts = current_drafts(con)
@@ -191,8 +208,9 @@ def email_drafts(settings: Settings, con, reviewer: str) -> None:
                 except review.ReviewError as exc:
                     st.error(str(exc))
                 else:
-                    settings.outputs.mkdir(exist_ok=True)
-                    write_eml_files(settings, con)
+                    if not demo:
+                        settings.outputs.mkdir(exist_ok=True)
+                        write_eml_files(settings, con)
                     finish("Email approved. It has not been sent." if approve else
                            "Edits saved." if save else "Email rejected.")
 
@@ -210,12 +228,13 @@ def audit_log(con) -> None:
         columns=["Time (UTC)", "Who", "Action", "Item", "Details"]), hide_index=True, width="stretch", height=640)
 
 
-def main() -> None:
+def main(demo: bool = False) -> None:
+    """demo=True is the public version: saved results, no API key, and nothing written to disk."""
     st.set_page_config(page_title="Compliance Gate", layout="wide")
     st.html(STYLE)
     settings = load_settings(Path(os.environ.get("GATE_ROOT", ROOT)))
     try:
-        con = db.connect(settings.db_path)
+        con = demo_connection() if demo else db.connect(settings.db_path)
         lines = load_lines(settings, con)
     except FileNotFoundError:
         lines = []
@@ -227,6 +246,9 @@ def main() -> None:
         page = st.radio("Go to", ["Dashboard", "Bill details", "Email drafts", "Audit log"], label_visibility="collapsed")
         reviewer = st.text_input("Your name", "Finance reviewer")
         st.caption(f"Payment date: {settings.as_of:%b %d, %Y}. Fictional data.")
+    if demo:
+        st.caption("Public demo: fictional data and saved results from a real AI run. Try anything. "
+                   "Your changes are visible only to you and reset when you reload.")
     if flash := st.session_state.pop("flash", None):
         st.toast(flash)
     if page == "Dashboard":
@@ -234,10 +256,12 @@ def main() -> None:
     elif page == "Bill details":
         bill_details(settings, con, lines, reviewer)
     elif page == "Email drafts":
-        email_drafts(settings, con, reviewer)
+        email_drafts(settings, con, reviewer, demo)
     else:
         audit_log(con)
-    con.close()
+    if not demo:
+        con.close()
 
 
-main()
+if __name__ == "__main__":
+    main()

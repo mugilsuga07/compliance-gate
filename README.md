@@ -40,6 +40,9 @@ make app
 | `make test` | Runs the tests |
 | `make data` | Regenerates the fictional documents |
 
+`streamlit_app.py` is the public demo version: it shows saved results from the real AI run, needs no API key and keeps
+each visitor's changes private.
+
 Results are written to `outputs/`. Start with `weekly_summary.html`, `tracker.xlsx` and `eval_report.md`.
 
 ## Results
